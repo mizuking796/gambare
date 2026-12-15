@@ -1,4 +1,4 @@
-const CACHE_NAME = 'eye-fatigue-monitor-v1';
+const CACHE_NAME = 'eye-fatigue-monitor-v2';
 const urlsToCache = [
   '/gambare/',
   '/gambare/index.html',
